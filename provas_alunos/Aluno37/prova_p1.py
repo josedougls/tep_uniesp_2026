@@ -8,8 +8,8 @@ INSTRUÇÕES
 - Ao terminar, salve como  prova_p1_SEUNOME.py  e envie o arquivo.
 """
 
-NOME = "__________________________"       # preencha com seu nome completo
-MATRICULA = "__________________________"  # preencha com sua matrícula
+NOME = "Jose Douglas da Costa Silva"       # preencha com seu nome completo
+MATRICULA = "2024111460021"  # preencha com sua matrícula
 
 
 # ---------------------------------------------------------------------------
@@ -21,8 +21,21 @@ MATRICULA = "__________________________"  # preencha com sua matrícula
 # ---------------------------------------------------------------------------
 
 resposta_1 = """
-Escreva sua resposta aqui, substituindo este texto.
+A lista guarda vários elementos em uma sequência, que são acessados pela posição. Já o dicionário guarda informações em pares de chave e valor.
+
+Usaria uma lista para guardar nomes de alunos e um dicionário para guardar os dados de uma pessoa, como nome e idade.
+
+Lista:
+
+alunos = ["Gabriel", "Jose", "Alberto"]
+print(alunos[0])
+
+Dicionário:
+
+aluno = {"nome": "Douglas", "idade": 22}
+print(aluno["nome"])
 """
+
 
 
 # ---------------------------------------------------------------------------
@@ -53,8 +66,21 @@ Escreva sua resposta aqui, substituindo este texto.
 # ---------------------------------------------------------------------------
 
 def alunos_aprovados(alunos, media_minima=6.0):
-    # Escreva sua solução aqui, substituindo a linha abaixo.
-    pass
+    aprovados = []
+
+    for aluno in alunos:
+        notas = aluno["notas"]
+
+        if len(notas) > 0:
+            media = sum(notas) / len(notas)
+
+            if media >= media_minima:
+                aprovados.append(aluno["nome"])
+
+    aprovados.sort()
+    return aprovados
+
+
 
 
 # ---------------------------------------------------------------------------
